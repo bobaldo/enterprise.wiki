@@ -4,4 +4,4 @@ direi di fare così, ognuno di noi scrive il proprio nome dell'app o anche più.
 
 proposte
 
-BirthdayReminder x
+BirthdayReminder x x
