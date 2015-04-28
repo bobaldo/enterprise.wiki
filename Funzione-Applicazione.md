@@ -2,10 +2,12 @@ In questa pagina sono spiegate le funzioni dell'applicazione (PAGINA DA LEGGERE 
 
 L'idea di base dell'applicazione è memorizzare una serie di date di nascita dei propri amici e "ricorda di inviare un messaggio suggerendo un template proprio".
 
-L'import principale dei propri amici lo si fa da Facebook autenticandosi e recuperando la lista dei propri amici la prima volta che sia apre (pensare a qualcosa che una volta fatto l'import da Facebook non lo rifaccia ogni volta, ma solo alla richiesta dell'utente)
+L'importazione principale dei propri amici lo si fa da Facebook autenticandosi e recuperando la lista dei propri amici la prima volta che sia apre (pensare a qualcosa che una volta fatto l'import da Facebook non lo rifaccia ogni volta, ma solo alla richiesta dell'utente)
 
 Sarà sempre possibile inserire un amico non su Facebook e gestire tutti gli amici registrati.
 
 La memorizzazione dei propri amici sarà fatta su PARSE
+
+Inserire una lista di frasi, in modo da cambiare i messaggi di auguri a random (per non inviare solita frase). Ovviamente divisi per uomo, donna e utilizzabili per entrambi basandosi sul sesso. La memorizzazione avviene su Parse di questi messaggi
 
 L'applicazione per ogni amico schedulerà una notifica all'utente che quando viene selezionata mostra il template del messaggio preparato e lo invia
