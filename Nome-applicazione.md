@@ -6,4 +6,4 @@ proposte
 
 * BirthdayReminder x 
 * HappyWishes x x
-* Augury x
+* Augury x x
