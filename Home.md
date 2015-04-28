@@ -4,6 +4,6 @@ Welcome to the enterprise wiki!
 
 [Funzione Applicazione](Funzione Applicazione)
 
-[Facebook SDK](Facebook)
+[Facebook SDK](Facebook SDK)
 
 [Twitter TODO](Twitter)
