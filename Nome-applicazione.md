@@ -5,5 +5,5 @@ direi di fare così, ognuno di noi scrive il proprio nome dell'app o anche più.
 proposte
 
 * BirthdayReminder x 
-* HappyWishes x x
+* HappyWishes x x x
 * Augury! x x x
