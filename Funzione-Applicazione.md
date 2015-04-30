@@ -2,7 +2,7 @@ In questa pagina sono spiegate le funzioni dell'applicazione (PAGINA DA LEGGERE 
 
 L'idea di base dell'applicazione è memorizzare una serie di date di nascita dei propri amici e "ricorda di inviare un messaggio suggerendo un template proprio".
 
-0.5 indica la versione da portare all'esame
+v 0.5 indica la versione da portare all'esame
 
 * 0.5 L'importazione principale dei propri amici la si fa da Facebook autenticandosi e recuperando la lista dei propri amici la prima volta che sia apre l'applicazione. (Importazione trimestrale da Facebook per scaricare gli amici) (pensare a qualcosa che una volta fatto l'import da Facebook non lo rifaccia ogni volta, ma solo alla richiesta dell'utente). Vedere se l'autenticazione su Facebook si può fare senza il button esplicito. Inserire popup che chiede di scaricare i compleanni dei propri amici.
 
@@ -16,7 +16,7 @@ v. 1.0
 
 * 1.0  scaricare la lista forzata di tutti gli amici di Facebook ripristinando tutti quelli cancellati
 
-* notifica di invio automatico degli auguri se impostato nell'applicazione 
+* 1.0 notifica di invio automatico degli auguri se impostato nell'applicazione 
 
 
 
