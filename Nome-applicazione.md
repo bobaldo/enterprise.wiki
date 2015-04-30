@@ -7,3 +7,6 @@ proposte
 * BirthdayReminder x 
 * HappyWishes x x x
 * Augury! x x x
+
+Nome applicazione scelto Augury!
+Nome dominio individuato augury.it
