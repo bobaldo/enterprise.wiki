@@ -12,6 +12,10 @@ o.5 indica la versione da portare all'esame
 
 * 1.0  scaricare la lista forzata di tutti gli amici di Facebook ripristinando tutti quelli cancellati
 
+* notifica di invio automatico degli auguri se impostato nell'applicazione
+
+* notifica di compleanno con apertura applicazione e visualizzazione randomica di un testo di augri da inviare
+
 Inserire una lista di frasi, in modo da cambiare i messaggi di auguri a random (per non inviare solita frase). Ovviamente divisi per uomo, donna e utilizzabili per entrambi basandosi sul sesso. La memorizzazione avviene su Parse di questi messaggi
 
 L'applicazione per ogni amico schedulerà una notifica all'utente che quando viene selezionata mostra il template del messaggio preparato e lo invia
