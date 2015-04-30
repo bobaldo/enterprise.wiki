@@ -6,7 +6,7 @@ L'idea di base dell'applicazione è memorizzare una serie di date di nascita dei
 
 * 0.5 Sarà sempre possibile inserire un amico non su Facebook e gestire tutti gli amici registrati.
 
-La memorizzazione dei propri amici sarà fatta su PARSE
+* 0.5 La memorizzazione dei propri amici sarà fatta su PARSE
 
 Inserire una lista di frasi, in modo da cambiare i messaggi di auguri a random (per non inviare solita frase). Ovviamente divisi per uomo, donna e utilizzabili per entrambi basandosi sul sesso. La memorizzazione avviene su Parse di questi messaggi
 
