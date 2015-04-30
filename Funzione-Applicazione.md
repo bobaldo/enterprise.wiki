@@ -11,3 +11,5 @@ La memorizzazione dei propri amici sarà fatta su PARSE
 Inserire una lista di frasi, in modo da cambiare i messaggi di auguri a random (per non inviare solita frase). Ovviamente divisi per uomo, donna e utilizzabili per entrambi basandosi sul sesso. La memorizzazione avviene su Parse di questi messaggi
 
 L'applicazione per ogni amico schedulerà una notifica all'utente che quando viene selezionata mostra il template del messaggio preparato e lo invia
+
+il sito deve supportare l'italiano e l'inglese
