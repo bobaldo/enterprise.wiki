@@ -4,6 +4,8 @@ L'idea di base dell'applicazione è memorizzare una serie di date di nascita dei
 
 L'importazione principale dei propri amici lo si fa da Facebook autenticandosi e recuperando la lista dei propri amici la prima volta che sia apre (pensare a qualcosa che una volta fatto l'import da Facebook non lo rifaccia ogni volta, ma solo alla richiesta dell'utente). Vedere se l'autenticazione su Facebook si può fare senza il button esplicito
 
+Importazione trimestrale da Facebook per scaricare gli amici
+
 Sarà sempre possibile inserire un amico non su Facebook e gestire tutti gli amici registrati.
 
 La memorizzazione dei propri amici sarà fatta su PARSE
