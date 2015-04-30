@@ -8,5 +8,8 @@ proposte
 * HappyWishes x x x
 * Augury! x x x
 
-Nome applicazione scelto Augury!
-Nome dominio individuato augury.it
+Indicazioni Nome applicazione
+
+* Nome applicazione scelto Augury!
+* Nome dominio individuato augury.it
+* SDK minimo API 18
