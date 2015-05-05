@@ -7,5 +7,3 @@ Welcome to the enterprise wiki!
 [Facebook SDK](Facebook SDK)
 
 [How use Git](How use Git)
-
-[Twitter TODO](Twitter)
