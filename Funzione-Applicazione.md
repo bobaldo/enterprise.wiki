@@ -12,6 +12,8 @@ v 0.5 indica la versione da portare all'esame
 
 * 0.5 notifica di compleanno con apertura applicazione e visualizzazione randomica di un testo di augri da inviare
 
+* 0.5 aggiungere [Google Analytics](http://www.google.com/analytics/mobile/)
+
 v. 1.0
 
 * 1.0  scaricare la lista forzata di tutti gli amici di Facebook ripristinando tutti quelli cancellati
