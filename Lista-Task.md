@@ -22,5 +22,7 @@ E' stato sincronizzato Parse con Facebook.
 
 - inserire dei commenti nel codice dove si spiegano le logiche dietro la struttura di programmazione
 
-- Riagganciare i dati tratti da Parse all'interno dell'adapter (quindi FriendArrayAdapter)
+- Riagganciare i dati tratti da Parse all'interno dell'adapter (quindi _FriendArrayAdapter_)
+
+- Risistemare il _FacebookLoginWithReadPermission_ (allo stato attuale restituisce "null")
 
